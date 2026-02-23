@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jessica Farag | Flutter Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #02539a; /* Flutter Blue */
+            --secondary: #45d1fd;
+            --dark: #0f172a;
+        }
+        body {
+            font-family: 'Inter', 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #02539a 0%, #011627 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .contact-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: #45d1fd;
+            transform: scale(1.02);
+        }
+        .flutter-logo {
+            animation: pulse 3s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.05); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.9; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-700 font-['Poppins'] tracking-tight">JF<span class="text-cyan-500">.</span></div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+                <a href="#contact" class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition shadow-md">Get in Touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 hero-gradient text-white relative overflow-hidden">
+        <div class="absolute top-20 right-10 w-64 h-64 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
+        <div class="absolute bottom-20 left-10 w-64 h-64 bg-cyan-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
+        
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center w-full z-10">
+            <div>
+                <h2 class="text-blue-400 font-bold mb-4 tracking-widest uppercase text-sm">Flutter Developer</h2>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-cyan-300">Jessica Farag</span>
+                </h1>
+                <p class="text-xl text-slate-300 mb-10 max-w-lg leading-relaxed font-light">
+                    Building mobile applications with Flutter that focus on clarity, ease of interaction, and responsive performance.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#projects" class="bg-white text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-slate-100 transition shadow-xl">View Work</a>
+                    <a href="#contact" class="border border-white/30 px-8 py-3 rounded-xl font-bold hover:bg-white/10 transition">Connect Now</a>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <div class="relative w-64 h-64 md:w-96 md:h-96">
+                    <svg class="flutter-logo w-full h-full text-blue-400/80 drop-shadow-2xl" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M14.314 0L2.3 12l4.6 4.601L21.214 2.302l-6.9-2.302zm-1.15 8.05L6.9 13.8l5.175 5.175 6.9-6.9-5.811-4.025zM2.3 12l4.6 4.601 5.175-5.175L7.475 6.825 2.3 12zm11.214 7.189l-5.175-5.175 5.175 5.175 6.9 6.9h4.6L13.514 19.189z"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-12 relative inline-block text-slate-800">
+                Who Am I?
+                <span class="absolute -bottom-3 left-0 w-full h-1.5 bg-blue-600 rounded-full"></span>
+            </h2>
+            <div class="space-y-6 text-lg text-slate-600 leading-relaxed">
+                <p>
+                    I am Jessica Farag Abdou, a Flutter Developer dedicated to crafting seamless mobile experiences. My focus lies in creating applications that balance high-level structure with intuitive user interactions.
+                </p>
+                <p>
+                    My core strength is <strong>translating user needs into functional features</strong>. I am deeply committed to responsive performance and clean code architecture. I constantly refine my skills by tackling real-world challenges and practical projects.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-32 bg-slate-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold mb-4 text-slate-800">Tech Stack</h2>
+                <p class="text-slate-500">The tools I use to bring ideas to life</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="bg-white p-10 rounded-3xl shadow-sm text-center card-hover border border-slate-200">
+                    <div class="text-blue-600 text-5xl mb-6">📱</div>
+                    <h3 class="font-bold text-lg">Flutter SDK</h3>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm text-center card-hover border border-slate-200">
+                    <div class="text-blue-600 text-5xl mb-6">🎯</div>
+                    <h3 class="font-bold text-lg">Dart</h3>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm text-center card-hover border border-slate-200">
+                    <div class="text-blue-600 text-5xl mb-6">📐</div>
+                    <h3 class="font-bold text-lg">Architecture</h3>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm text-center card-hover border border-slate-200">
+                    <div class="text-blue-600 text-5xl mb-6">⚡</div>
+                    <h3 class="font-bold text-lg">State Mgmt</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-32 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold mb-4 text-slate-800">Featured Projects</h2>
+                <p class="text-slate-500">Practical applications built for real-world impact</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="group relative overflow-hidden rounded-3xl shadow-2xl aspect-video bg-slate-900">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent flex flex-col justify-end p-10 text-white transition-all group-hover:pb-14">
+                        <h3 class="text-3xl font-bold mb-3">Smart Services App</h3>
+                        <p class="text-slate-300 max-w-sm">A clean, functional solution focused on intuitive user navigation and fast performance.</p>
+                        <div class="mt-6 flex gap-3">
+                            <span class="text-sm bg-white/20 backdrop-blur-md px-3 py-1 rounded-full border border-white/10">Flutter</span>
+                            <span class="text-sm bg-white/20 backdrop-blur-md px-3 py-1 rounded-full border border-white/10">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-3xl shadow-2xl aspect-video bg-slate-800">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent flex flex-col justify-end p-10 text-white transition-all group-hover:pb-14">
+                        <h3 class="text-3xl font-bold mb-3">Social Interaction Platform</h3>
+                        <p class="text-slate-300 max-w-sm">Focusing on responsive layouts and seamless API integration for a fluid experience.</p>
+                        <div class="mt-6 flex gap-3">
+                            <span class="text-sm bg-white/20 backdrop-blur-md px-3 py-1 rounded-full border border-white/10">Dart</span>
+                            <span class="text-sm bg-white/20 backdrop-blur-md px-3 py-1 rounded-full border border-white/10">REST API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6">Let's Connect</h2>
+            <p class="text-slate-400 mb-16 text-lg">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+            
+            <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <!-- LinkedIn Updated with your specific link -->
+                <a href="https://www.linkedin.com/in/jessica-farag-a9941138a" target="_blank" class="contact-card group flex flex-col items-center p-10 rounded-3xl bg-white/5 border border-white/10 transition-all duration-300">
+                    <div class="bg-[#0077b5]/20 p-5 rounded-2xl mb-6 text-[#0077b5] group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">LinkedIn</h4>
+                    <p class="text-slate-400 text-sm">Professional Profile</p>
+                </a>
+
+                <!-- Gmail -->
+                <a href="mailto:jessicafarag99@gmail.com" class="contact-card group flex flex-col items-center p-10 rounded-3xl bg-white/5 border border-white/10 transition-all duration-300">
+                    <div class="bg-[#ea4335]/20 p-5 rounded-2xl mb-6 text-[#ea4335] group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Email</h4>
+                    <p class="text-slate-400 text-sm">jessicafarag99@gmail.com</p>
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/201204156615" target="_blank" class="contact-card group flex flex-col items-center p-10 rounded-3xl bg-white/5 border border-white/10 transition-all duration-300">
+                    <div class="bg-[#25d366]/20 p-5 rounded-2xl mb-6 text-[#25d366] group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.417-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.305 1.652zm6.599-3.835c1.52.909 3.21 1.389 4.938 1.391h.005c5.648 0 10.244-4.595 10.246-10.243.001-2.737-1.064-5.31-2.999-7.247-1.935-1.937-4.509-3.003-7.244-3.003-5.648 0-10.243 4.596-10.246 10.243-.001 1.808.473 3.57 1.371 5.116l-1.01 3.687 3.779-.991z"/></svg>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">WhatsApp</h4>
+                    <p class="text-slate-400 text-sm">+20 120 415 6615</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-slate-950 text-center border-t border-white/5">
+        <p class="text-slate-500 text-sm">© 2024 Jessica Farag Abdou. Built with 💙 for Flutter Communities.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
